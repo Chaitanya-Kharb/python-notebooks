@@ -1,0 +1,11 @@
+Student_ID,Name,Age,Gender,Math_Score,Programming_Score,Attendance_Percentage,Semester,Branch,Graduation_Year,Internship,Email
+CSE001,Amit Sharma,20,Male,85.5,90.0,95.0,3,CSE,2026,True,amit.sharma@college.com
+CSE002,Priya Singh,21,Female,78.0,82.0,88.0,4,CSE,2025,False,priya.singh@college.com
+CSE003,Rahul Verma,19,Male,,85.0,92.0,3,CSE,2026,True,rahul.verma@college.com
+CSE004,Sneha Patel,22,Female,92.5,88.0,78.0,5,CSE,2024,True,sneha.patel@college.com
+CSE005,Vikram Rao,20,Male,88.0,,85.0,4,CSE,2025,False,vikram.rao@college.com
+CSE006,Anjali Gupta,21,Female,76.5,80.0,90.0,3,CSE,2026,False,anjali.gupta@college.com
+CSE007,Rohit Kumar,23,Male,90.0,92.0,92.0,6,CSE,2024,True,rohit.kumar@college.com
+CSE008,Neha Yadav,20,Female,,78.0,80.0,4,CSE,2025,False,neha.yadav@college.com
+CSE009,Karan Singh,22,Male,85.0,86.0,88.0,5,CSE,2024,True,karan.singh@college.com
+CSE010,Amit Sharma,21,Male,88.0,90.0,95.0,3,CSE,2026,True,amit.sharma2@college.com
